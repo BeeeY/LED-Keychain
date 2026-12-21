@@ -1,0 +1,10 @@
+﻿Designator,Quantity,Value,Footprint,Package,MPN,DNP,Mount_Type,Description,KiLib_Generator,Sim.Pins,Sim.Device,Sim.Type
+C1,1,0.01uf,CP_Radial_D5.0mm_P2.00mm,,,,tht,Polarized capacitor,capacitor/THT/other,,,
+C2,1,1uf,C_Disc_D7.5mm_W2.5mm_P5.00mm,,,,tht,Unpolarized capacitor,capacitor/THT/other,,,
+"D1, D2, D3, D4, D5, D6, D7, D8, D9",9,LED,LED_D3.0mm,,,,tht,Light emitting diode,LED/THT,1=K 2=A,,
+J1,1,Conn_01x02_Socket,PinHeader_1x01_P2.54mm_Vertical,,,,tht,"Generic connector, single row, 01x02, script generated",connector/pin_header_socket,,,
+R1,1,1k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,tht,Resistor,resistor/THT,,,
+R2,1,470k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,,,,tht,Resistor,resistor/THT,,,
+RV1,1,50k,Potentiometer_Vishay_T93YA_Vertical,,,,tht,Potentiometer,,1=r0 2=wiper 3=r1,R,POT
+U1,1,NE555P,DIP-8_W7.62mm,,,,tht,"Precision Timers, 555 compatible, PDIP-8",package/DIP/legacy,,,
+U2,1,4017,N16,,,,tht,Johnson Counter ( 10 outputs ),,,,
